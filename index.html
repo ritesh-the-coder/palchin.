@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Just For You</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  background: black;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+}
+
+.container {
+  max-width: 600px;
+  padding: 20px;
+}
+
+#text {
+  font-size: 22px;
+  line-height: 1.6;
+  min-height: 120px;
+  transition: 0.5s;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 30px;
+  border: none;
+  background: white;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4d6d;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div id="text">Tap the button… 🖤</div>
+  <button onclick="next()">Continue</button>
+</div>
+
+<script>
+const messages = [
+  "Hey… I know today isn’t easy for you.",
+  "And I also know you might not feel like talking much…",
+  "But still… I didn’t want you to feel alone.",
+  "So I made this… just for you.",
+  "You don’t have to smile today.",
+  "You don’t have to be strong either.",
+  "Just exist… and let things be slow.",
+  "And somewhere in all this…",
+  "remember…",
+  "someone is quietly caring about you 🖤",
+  "Always."
+];
+
+let i = 0;
+
+function next() {
+  if (i < messages.length) {
+    document.getElementById("text").innerText = messages[i];
+    i++;
+  } else {
+    document.getElementById("text").innerText = "Now go… take rest. I’m right here 🖤";
+  }
+}
+</script>
+
+</body>
+</html>
